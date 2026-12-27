@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michele Fornaciai | Serial dependence &amp; perceptual history | University of Trieste</title>
+<meta name="description" content="Michele Fornaciai, Assistant Professor at the University of Trieste. Research on the neural mechanisms of serial dependence and perceptual history, using EEG, computational modelling and brain stimulation.">
+<meta name="keywords" content="serial dependence, perceptual history, EEG, neural variability, numerosity, time perception, cognitive neuroscience, University of Trieste">
+<meta property="og:title" content="Michele Fornaciai | Serial dependence &amp; perceptual history">
+<meta property="og:description" content="How the brain uses the recent past to stabilise perception. Research at the University of Trieste.">
+<meta property="og:type" content="website">
+<!-- EDIT: replace with the final address of the site -->
+<link rel="canonical" href="https://YOURUSERNAME.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Michele Fornaciai",
+  "jobTitle": "Assistant Professor",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Trieste"},
+  "email": "mailto:michele.fornaciai@units.it",
+  "knowsAbout": ["Serial dependence", "Perceptual history", "EEG", "Neural variability", "Numerosity perception", "Time perception"],
+  "sameAs": [
+    "https://orcid.org/0000-0003-3350-9439",
+    "https://www.scopus.com/authid/detail.uri?authorId=57220323729"
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #1d2430;
+    --muted: #5b6575;
+    --line: #e3e7ed;
+    --bg: #ffffff;
+    --soft: #f5f7fa;
+    --accent: #1f5f8b;
+    --accent-soft: #e8f1f8;
+    --maxw: 920px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+  /* Navigation */
+  header.nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid var(--line);
+  }
+  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  header.nav .brand { font-weight: 600; color: var(--ink); }
+  header.nav nav a { margin-left: 22px; color: var(--muted); font-size: 15px; }
+  header.nav nav a:hover { color: var(--accent); text-decoration: none; }
+
+  /* Intro */
+  .hero { padding: 56px 0 40px; border-bottom: 1px solid var(--line); }
+  .hero .grid { display: grid; grid-template-columns: 180px 1fr; gap: 36px; align-items: start; }
+  .photo {
+    width: 180px; height: 180px; border-radius: 50%;
+    background: var(--accent-soft) center/cover no-repeat;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 54px; font-weight: 600; color: var(--accent);
+    overflow: hidden;
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 4px; }
+  .role { color: var(--muted); margin: 0 0 18px; }
+  .tagline { font-size: 21px; line-height: 1.4; margin: 0 0 16px; color: var(--accent); font-weight: 500; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .links a {
+    border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px;
+    font-size: 14px; color: var(--ink);
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+  /* Sections */
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font-size: 24px; margin: 0 0 22px; }
+  h3 { font-size: 19px; margin: 0 0 8px; }
+  .lead { font-size: 18px; }
+
+  .card {
+    background: var(--soft); border-radius: 10px; padding: 22px 24px; margin-bottom: 18px;
+  }
+  .card.flagship { background: var(--accent-soft); border-left: 4px solid var(--accent); }
+  .card p { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { margin: 8px 0 0; padding-left: 20px; }
+  .card li { margin-bottom: 4px; }
+  .tag { display: inline-block; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+  .project { border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  .project .meta { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .project p { margin: 0; font-size: 15px; }
+
+  .pubs h3 { margin-top: 28px; }
+  .pubs h3:first-of-type { margin-top: 0; }
+  ol.publist { list-style: none; padding: 0; margin: 0; }
+  ol.publist li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  ol.publist li:last-child { border-bottom: none; }
+  .me { font-weight: 600; }
+  .journal { font-style: italic; }
+  .note { color: var(--muted); font-size: 14px; }
+
+  .team { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .team ul { padding-left: 20px; margin: 6px 0 0; }
+  .team li { margin-bottom: 4px; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+
+  @media (max-width: 700px) {
+    header.nav nav { display: none; }
+    .hero .grid { grid-template-columns: 1fr; gap: 20px; }
+    .photo { width: 130px; height: 130px; font-size: 40px; }
+    h1 { font-size: 28px; }
+    .team { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Michele Fornaciai</a>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== INTRO ===================== -->
+  <div class="hero">
+    <div class="wrap grid">
+      <!-- EDIT: put a square photo named photo.jpg in the same folder; the initials show until then -->
+      <div class="photo"><img src="photo.jpg" alt="Michele Fornaciai" onerror="this.remove()">MF</div>
+      <div>
+        <h1>Michele Fornaciai</h1>
+        <p class="role">Assistant Professor &middot; Department of Life Sciences, University of Trieste, Italy</p>
+        <p class="tagline">How does the brain use the recent past to stabilise what we perceive?</p>
+        <p>I study the neural mechanisms of <strong>serial dependence</strong>, the tendency of current perception to be drawn towards what we have just seen or heard. I pioneered the electrophysiological study of this phenomenon, identifying its first EEG signature, and have since built one of the most extensive bodies of neuroimaging work on it. My lab combines psychophysics, EEG, computational modelling and brain stimulation to understand how the brain leverages its own recent history to keep perception stable in a changing world.</p>
+        <div class="links">
+          <a href="mailto:michele.fornaciai@units.it">Email</a>
+          <!-- EDIT: replace with your Google Scholar profile URL -->
+          <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+          <a href="https://orcid.org/0000-0003-3350-9439">ORCID</a>
+          <a href="https://www.scopus.com/authid/detail.uri?authorId=57220323729">Scopus</a>
+          <!-- EDIT: upload your CV as cv.pdf in the same folder -->
+          <a href="cv.pdf">CV (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <section id="research">
+    <div class="wrap">
+      <h2>Research</h2>
+
+      <div class="card flagship">
+        <span class="tag">Main research line</span>
+        <h3>Neural mechanisms of serial dependence</h3>
+        <p>What we perceive now is shaped by what we perceived a moment ago. I initiated this line of research in 2016 and have led it across three institutions (UMass Amherst, SISSA, UCLouvain, and now the University of Trieste), funded mostly by my own fellowships and grants. This work has shown that serial dependence:</p>
+        <ul>
+          <li>leaves a signature in visual-evoked brain activity that can be decoded even without an explicit task (<a href="https://doi.org/10.1177/0956797617737385">Psychological Science, 2018</a>);</li>
+          <li>emerges early in sensory processing and predicts the behavioural bias (<a href="https://doi.org/10.1523/JNEUROSCI.1451-22.2023">Journal of Neuroscience, 2023</a>);</li>
+          <li>persists in latent neural traces that can be reactivated by brief visual &ldquo;pings&rdquo; (<a href="https://doi.org/10.1162/jocn_a_01474">Journal of Cognitive Neuroscience, 2020</a>);</li>
+          <li>depends on awareness and feedback signals (<a href="https://doi.org/10.1167/19.5.21">Journal of Vision, 2019</a>; <a href="https://doi.org/10.1016/j.cortex.2020.11.013">Cortex, 2021</a>);</li>
+          <li>relies on modality- and dimension-specific mechanisms (<a href="https://doi.org/10.1186/s12915-026-02515-9">BMC Biology, 2026</a>; <a href="https://doi.org/10.1186/s12915-026-02701-9">BMC Biology, 2026</a>);</li>
+          <li>extends to stimuli held in memory (<a href="https://doi.org/10.1016/j.cognition.2020.104250">Cognition, 2020</a>).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="tag">Current direction</span>
+        <h3>Neural variability and perceptual stability</h3>
+        <p>Brain activity fluctuates constantly, yet perception and behaviour remain remarkably stable. Building on my work on serial dependence, I am investigating how the brain's intrinsic variability relates to the stability of perception, combining EEG, computational modelling and non-invasive brain stimulation, and how this relationship changes across individuals and over the lifespan.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">Second research line</span>
+        <h3>Magnitude perception: number, time and their integration</h3>
+        <p>As senior author, I lead research on how the brain represents numerosity and duration, and how these magnitudes are integrated over time and across dimensions. Earlier work showed that numerosity is encoded early in visual cortex (<a href="https://doi.org/10.1016/j.neuroimage.2017.05.069">NeuroImage, 2017</a>) and that it is computed through divisive normalisation (<a href="https://doi.org/10.1093/cercor/bhae418">Cerebral Cortex, 2024</a>), providing the modelling framework I now apply to perceptual history.</p>
+      </div>
+
+      <p class="note">Methods: psychophysics &middot; EEG (event-related potentials, multivariate decoding, time-frequency analysis) &middot; computational modelling &middot; TMS and TMS-EEG &middot; laminar fMRI (in collaboration).</p>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>NeCode</h3>
+          <p class="meta">Principal Investigator &middot; 2025&ndash;2028 &middot; University of Trieste</p>
+          <p>The neural code of perceptual history and the emergence of serial dependence effects. Young Researchers grant, Italian Ministry of University and Research (NextGenerationEU).</p>
+        </div>
+        <div class="project">
+          <h3>PreVis</h3>
+          <p class="meta">Marie Sk&#322;odowska-Curie fellow &middot; 2023&ndash;2025 &middot; UCLouvain</p>
+          <p>How perceptual history shapes vision: neural mechanisms and predictive properties. MSCA Postdoctoral Fellowship (Horizon Europe).</p>
+        </div>
+        <div class="project">
+          <h3>NeSt</h3>
+          <p class="meta">Marie Sk&#322;odowska-Curie fellow &middot; 2019&ndash;2021 &middot; SISSA</p>
+          <p>Neural mechanisms of perceptual stability in magnitude perception. MSCA Individual Fellowship (Horizon 2020).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section id="publications" class="pubs">
+    <div class="wrap">
+      <h2>Selected publications</h2>
+      <p class="note">* equal contribution. Full list on <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a> and <a href="https://orcid.org/0000-0003-3350-9439">ORCID</a>.</p>
+
+      <h3>Serial dependence and perceptual history</h3>
+      <ol class="publist">
+        <li><span class="me">Fornaciai, M.</span>, Togoli, I., Binisti, S., &amp; Collignon, O. Serial dependence generalizes across the senses. <span class="journal">bioRxiv</span> (preprint). <a href="https://doi.org/10.64898/2026.03.16.712008">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, Togoli, I., &amp; Collignon, O. (2026). Cross-dimension serial dependence effects between numerosity and duration. <span class="journal">BMC Biology</span>, 24, 230. <a href="https://doi.org/10.1186/s12915-026-02701-9">doi</a></li>
+        <li>Togoli, I.*, <span class="me">Fornaciai, M.</span>*, &amp; Bueti, D. (2026). Different modality-specific mechanisms mediate serial dependence effects in visual and auditory perception. <span class="journal">BMC Biology</span>, 24, 95. <a href="https://doi.org/10.1186/s12915-026-02515-9">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, Togoli, I., &amp; Bueti, D. (2026). Domain-specific serial dependence mechanisms in numerosity and duration perception. <span class="journal">i-Perception</span>, 17. <a href="https://doi.org/10.1177/20416695261501399">doi</a></li>
+        <li>Esposito, D.*, <span class="me">Fornaciai, M.</span>*, &amp; Gori, M. (2026). Investigating the effect of response autocorrelation on n-back analyses of serial dependence. <span class="journal">Journal of Vision</span>, 26(1), 12. <a href="https://doi.org/10.1167/jov.26.1.12">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, Togoli, I., &amp; Bueti, D. (2023). Perceptual history biases are predicted by early visual-evoked activity. <span class="journal">The Journal of Neuroscience</span>, 43(21), 3860&ndash;3875. <a href="https://doi.org/10.1523/JNEUROSCI.1451-22.2023">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2022). The effect of abstract representation and response feedback on serial dependence in numerosity perception. <span class="journal">Attention, Perception, &amp; Psychophysics</span>. <a href="https://doi.org/10.3758/s13414-022-02518-y">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2021). Disentangling feedforward versus feedback processing in numerosity representation. <span class="journal">Cortex</span>, 135, 255&ndash;267. <a href="https://doi.org/10.1016/j.cortex.2020.11.013">doi</a></li>
+        <li>Togoli, I., Fedele, M., <span class="me">Fornaciai, M.</span>, &amp; Bueti, D. (2021). Serial dependence in time and numerosity perception is dimension-specific. <span class="journal">Journal of Vision</span>, 21(5), 6. <a href="https://doi.org/10.1167/jov.21.5.6">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2020). Attractive serial dependence between memorized stimuli. <span class="journal">Cognition</span>, 200, 104250. <a href="https://doi.org/10.1016/j.cognition.2020.104250">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2020). Neural dynamics of serial dependence in numerosity perception. <span class="journal">Journal of Cognitive Neuroscience</span>, 32(1), 141&ndash;154. <a href="https://doi.org/10.1162/jocn_a_01474">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2019). Serial dependence generalizes across different stimulus formats, but not different sensory modalities. <span class="journal">Vision Research</span>, 160, 108&ndash;115. <a href="https://doi.org/10.1016/j.visres.2019.04.011">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2019). Spontaneous repulsive adaptation in the absence of attractive serial dependence. <span class="journal">Journal of Vision</span>, 19(5), 21. <a href="https://doi.org/10.1167/19.5.21">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2018). Attractive serial dependence in the absence of an explicit task. <span class="journal">Psychological Science</span>, 29(3), 437&ndash;446. <a href="https://doi.org/10.1177/0956797617737385">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2018). Serial dependence in numerosity perception. <span class="journal">Journal of Vision</span>, 18(9), 15. <a href="https://doi.org/10.1167/18.9.15">doi</a></li>
+      </ol>
+
+      <h3>Magnitude perception and integration</h3>
+      <ol class="publist">
+        <li>Togoli, I., Collignon, O., Bueti, D., &amp; <span class="me">Fornaciai, M.</span> (2025). The mechanisms and neural signature of time-averaged numerosity perception. <span class="journal">Journal of Cognitive Neuroscience</span>, 37(2), 498&ndash;514. <a href="https://doi.org/10.1162/jocn_a_02263">doi</a></li>
+        <li>Togoli, I., Collignon, O., Bueti, D., &amp; <span class="me">Fornaciai, M.</span> (2025). Magnitude processing and integration entail perceptual processes independent from the task. <span class="journal">Imaging Neuroscience</span>, 3. <a href="https://doi.org/10.1162/imag_a_00485">doi</a></li>
+        <li>Croteau, J., <span class="me">Fornaciai, M.</span>, Huber, D. E., &amp; Park, J. (2024). The divisive normalization model of visual number sense: model predictions and experimental confirmation. <span class="journal">Cerebral Cortex</span>, 34(10), bhae418. <a href="https://doi.org/10.1093/cercor/bhae418">doi</a></li>
+        <li>Tonoyan, Y., <span class="me">Fornaciai, M.</span>, Parsons, B., &amp; Bueti, D. (2022). Subjective time is predicted by local and early visual processing. <span class="journal">NeuroImage</span>, 264, 119707. <a href="https://doi.org/10.1016/j.neuroimage.2022.119707">doi</a></li>
+        <li>Togoli, I., Bueti, D., &amp; <span class="me">Fornaciai, M.</span> (2022). The nature of magnitude integration: contextual interference versus active magnitude binding. <span class="journal">Journal of Vision</span>, 22(11), 11. <a href="https://doi.org/10.1167/jov.22.11.11">doi</a></li>
+        <li>Togoli, I., <span class="me">Fornaciai, M.</span>, &amp; Bueti, D. (2021). The specious interaction of time and numerosity perception. <span class="journal">Proceedings of the Royal Society B</span>, 288, 20211577. <a href="https://doi.org/10.1098/rspb.2021.1577">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, &amp; Park, J. (2018). Early numerosity encoding in visual cortex is not sufficient for the representation of numerical magnitude. <span class="journal">Journal of Cognitive Neuroscience</span>. <a href="https://doi.org/10.1162/jocn_a_01320">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, Brannon, E. M., Woldorff, M. G., &amp; Park, J. (2017). Numerosity processing in early visual cortex. <span class="journal">NeuroImage</span>, 157, 429&ndash;438. <a href="https://doi.org/10.1016/j.neuroimage.2017.05.069">doi</a></li>
+        <li><span class="me">Fornaciai, M.</span>, Cicchini, G. M., &amp; Burr, D. C. (2016). Adaptation to number operates on perceived rather than physical numerosity. <span class="journal">Cognition</span>, 151, 63&ndash;67. <a href="https://doi.org/10.1016/j.cognition.2016.03.006">doi</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM ===================== -->
+  <section id="team">
+    <div class="wrap">
+      <h2>Team &amp; collaborators</h2>
+      <div class="team">
+        <div>
+          <h3>Current</h3>
+          <ul>
+            <li>Rachele Zaniboni, Master's student (University of Trieste)</li>
+          </ul>
+          <h3 style="margin-top:20px">Former students and trainees</h3>
+          <ul>
+            <li>Samuel Binisti, Master's thesis (UCLouvain)</li>
+            <li>Emma Visibelli, Master's thesis (SISSA)</li>
+            <li>Marta Fedele, pre-doctoral student (SISSA)</li>
+            <li>Lucrezia Crepaldi, Martina Mazzega, Matteo Fantuz, undergraduate interns (SISSA)</li>
+            <li>Abigail Farrell, Bachelor's thesis (UMass Amherst)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Main collaborators</h3>
+          <ul>
+            <li>Olivier Collignon (UCLouvain, Belgium)</li>
+            <li>Domenica Bueti (SISSA, Italy)</li>
+            <li>Joonkoo Park (University of Massachusetts Amherst, USA)</li>
+            <li>Irene Togoli</li>
+          </ul>
+          <h3 style="margin-top:20px">Join the lab</h3>
+          <p>Students and postdocs interested in perceptual history, neural variability or EEG and brain stimulation are welcome to get in touch by <a href="mailto:michele.fornaciai@units.it">email</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Michele Fornaciai<br>
+      Department of Life Sciences, University of Trieste<br>
+      <!-- EDIT: add building and street address if you wish -->
+      Trieste, Italy<br>
+      <a href="mailto:michele.fornaciai@units.it">michele.fornaciai@units.it</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; Michele Fornaciai &middot; Last updated: December 2026</div>
+</footer>
+
+</body>
+</html>
